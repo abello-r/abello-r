@@ -8,7 +8,7 @@
 
 ## <picture><img src = "https://img.icons8.com/?size=100&id=25884&format=png&color=36BCF7FF" width = 25px></picture> **About me** 
 
-Software developer with 5 years of professional experience building products that solve real problems. I love hackathons, experimenting with AI, and creating things from scratch whether it's code or LEGO. Trained at 42 Madrid, where I learned to break down complex challenges into manageable pieces.
+Software developer with 6 years of professional experience. I care about the whole path, from understanding the problem to shipping something people actually use. I love hackathons, experimenting with AI, and building things from scratch, whether it's code or LEGO. Trained at 42 Madrid.
 
 ## <picture><img src = "https://github.com/abello-r/abello-r/blob/main/icons8-legostein-100.png" width = 25px></picture> **Main projects** 
 
@@ -66,7 +66,7 @@ Software developer with 5 years of professional experience building products tha
 <p>
 <br>
 </p>
-<p>I've worked with a lot of different technologies throughout my career, but here's my core stack the foundation I keep coming back to. Could I show this with standard tech icons? Sure. But where's the fun in that when you have LEGO?
+<p>I've worked with a lot of different technologies throughout my career, but here's my core stack: the foundation I keep coming back to. Could I show this with standard tech icons? Sure. But where's the fun in that when you have LEGO?
 </p>
 </div>
                                                                                       
