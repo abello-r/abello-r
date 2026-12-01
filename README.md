@@ -3,7 +3,7 @@
 </p>
 
 <p align="center"> 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Avenir&weight=200&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=435&lines=Turning+complex+problems+into+code;Automating+workflows+with+AI;Building+products+that+scale;Passionate+about+clean+architecture" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Avenir&weight=200&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=435&lines=From+idea+to+production;Letting+AI+do+the+boring+parts;3x+hackathon+winner;Code+is+just+LEGO+for+grown-ups" alt="Typing SVG" /></a>
 </p>
 
 ## <picture><img src = "https://img.icons8.com/?size=100&id=25884&format=png&color=36BCF7FF" width = 25px></picture> **About me** 
@@ -44,7 +44,7 @@ Software developer with 6 years of professional experience. I care about the who
 <p>
 <br>
 </p>
-<p>My core stack: the tools I keep coming back to. Could I show it with standard tech icons? Sure. But where's the fun in that when you have LEGO?
+<p>The tools I keep coming back to. Could I show it with standard tech icons? Sure. But where's the fun in that when you have LEGO?
 </p>
 </div>
                                                                                       
