@@ -34,31 +34,20 @@ Software developer with 5 years of professional experience building products tha
 </table>
 <table>
 <tr>
-<td width="50%">
-<h3 align="center">Profile Guard [Portfolio]</h3>
+<td>
+<h3 align="center">Quantum Migration Intelligence</h3>
 <div align="center">
-<a href="https://profile-guard.netlify.app" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/profile-guard.gif?raw=true"></a>
+<a href="https://google-qmi.com" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/quantum-migration-intelligence.png?raw=true"></a>
 <p>
 <br>
-<a href="https://profile-guard.netlify.app" target="_blank">
-<img src="https://img.shields.io/badge/Visit-63b8fe?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://google-qmi.com" target="_blank">
+<img src="https://img.shields.io/badge/Visit-63b8fe?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
+<a href="https://github.com/abello-r/PoC_Quantum_Migration_Intelligence" target="_blank">
+<img src="https://img.shields.io/badge/Code-63b8fe?style=for-the-badge&logo=github&logoColor=white">
 </a>
 </p>
-<p>The portfolio ensures robust protection of confidential data through cryptographic methods, guaranteeing secure access and management of sensitive content.</p>
-</div>
-</td>
-<td width="50%">
-<h3 align="center">NotJira</h3>
-<div align="center">
-<a href="https://n0tjira.netlify.app" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/n0tJira.gif?raw=true"></a>
-<br>
-<p>
-<br>
-<a href="https://n0tjira.netlify.app" target="_blank">
-<img src="https://img.shields.io/badge/Visit-63b8fe?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</p>
-<p>The Jira clone includes project management essentials with data tables, charts, translations, user authentication, and API security, built for educational purposes.</p>
+<p>A post-quantum readiness scanner: point it at a GitHub repository and it finds at-risk cryptography (RSA, ECC, AES-128…), scores the exposure and builds a prioritized migration roadmap.</p>
 </div>
 </td>
 </tr>
