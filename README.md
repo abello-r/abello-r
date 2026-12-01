@@ -44,7 +44,7 @@ Software developer with 6 years of professional experience. I care about the who
 <p>
 <br>
 </p>
-<p>I've worked with a lot of different technologies throughout my career, but here's my core stack: the foundation I keep coming back to. Could I show this with standard tech icons? Sure. But where's the fun in that when you have LEGO?
+<p>My core stack: the tools I keep coming back to. Could I show it with standard tech icons? Sure. But where's the fun in that when you have LEGO?
 </p>
 </div>
                                                                                       
