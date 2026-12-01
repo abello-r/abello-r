@@ -74,6 +74,19 @@ Software developer with 6 years of professional experience. I care about the who
 
 <td width="50%"><div align="center">
 
+**🥇 First Place - Cursor Build Night Málaga** • *Jul 2026*  
+
+![Python](https://img.shields.io/badge/-Python-5B7FE8?style=flat-square&logoColor=white)
+![Optimization](https://img.shields.io/badge/-Optimization-36BCF7?style=flat-square&logoColor=white)
+![Traffic](https://img.shields.io/badge/-Adaptive_Traffic_Control-36F7C5?style=flat-square&logoColor=white)
+
+A simulated city, 16 teams and 105 minutes to get traffic flowing by changing a single Python function. We built an adaptive traffic-light controller that read queues, road occupancy and waiting times in real time, and held up on hidden maps we had never seen.
+</div>
+
+---
+
+<div align="center">
+
 **🥇 First Place - CyberLegal Málaga Hackathon** • *Feb 2023*  
 
 ![AI](https://img.shields.io/badge/-AI_Chatbot-36BCF7?style=flat-square&logoColor=white)
