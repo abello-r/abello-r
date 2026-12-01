@@ -10,7 +10,7 @@
 
 Software developer with 6 years of professional experience. I care about the whole path, from understanding the problem to shipping something people actually use. I love hackathons, experimenting with AI, and building things from scratch, whether it's code or LEGO. Trained at 42 Madrid.
 
-## <picture><img src = "https://github.com/abello-r/abello-r/blob/main/icons8-legostein-100.png" width = 25px></picture> **Main projects** 
+## <picture><img src = "https://github.com/abello-r/abello-r/blob/main/icons8-legostein-100.png" width = 25px></picture> **Featured project** 
 
 <table>
 <tr>
@@ -33,8 +33,6 @@ Software developer with 6 years of professional experience. I care about the who
 </tr>
 </table>
 
-###
-
 ## <picture><img src = "https://github.com/abello-r/abello-r/blob/main/icons8-bl%C3%A4tter-100.png" width = 22px></picture> **Tech Stack & Achievements**
 
 <table>
@@ -42,7 +40,7 @@ Software developer with 6 years of professional experience. I care about the who
 <td width="50%">
 
 <div align="center">
-<img src="https://github.com/abello-r/abello-r/blob/main/Gemini_Generated_Image_y479ypy479ypy479-removebg-preview.png">
+<img src="https://github.com/abello-r/abello-r/blob/main/lego-stack.png?raw=true" alt="My core stack as LEGO bricks: Python, SQL, MongoDB, C, TypeScript, Docker and Ansible">
 <p>
 <br>
 </p>
