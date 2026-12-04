@@ -10,9 +10,24 @@
 
 Software developer with 6 years of professional experience. I care about the whole path, from understanding the problem to shipping something people actually use. I love hackathons, experimenting with AI, and building things from scratch, whether it's code or LEGO. Trained at 42 Madrid.
 
-## <picture><img src = "https://github.com/abello-r/abello-r/blob/main/icons8-legostein-100.png" width = 25px></picture> **Featured project** 
+## <picture><img src = "https://github.com/abello-r/abello-r/blob/main/icons8-legostein-100.png" width = 25px></picture> **Featured projects** 
 
 <table>
+<tr>
+<td>
+<h3 align="center">The Front Desk</h3>
+<div align="center">
+<a href="https://the-frontdesk.netlify.app" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/the-front-desk.png?raw=true" alt="The Front Desk: a pixel-art office where you stamp each request with the right status code"></a>
+<p>
+<br>
+<a href="https://the-frontdesk.netlify.app" target="_blank">
+<img src="https://img.shields.io/badge/Play-63b8fe?style=for-the-badge&logo=netlify&logoColor=white">
+</a>
+</p>
+<p>A pixel-art game to learn how APIs and webhooks work by running the front desk of a company that still runs on paper: 15 days in English, Spanish and French, stamping each request with the right status code.</p>
+</div>
+</td>
+</tr>
 <tr>
 <td>
 <h3 align="center">The Kingdom of Records</h3>
