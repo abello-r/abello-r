@@ -35,7 +35,7 @@ Software developer with 6 years of professional experience. I care about the who
 <td>
 <h3 align="center">The Front Desk</h3>
 <div align="center">
-<a href="https://the-frontdesk.netlify.app" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/the-front-desk.png?raw=true" alt="The Front Desk: a pixel-art office where you stamp each request with the right status code"></a>
+<a href="https://the-frontdesk.netlify.app" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/the-front-desk.gif?raw=true" alt="The Front Desk: playing a day at the front desk, attaching records and stamping requests"></a>
 <p>
 <br>
 <a href="https://the-frontdesk.netlify.app" target="_blank">
