@@ -48,24 +48,9 @@ Software developer with 6 years of professional experience. I care about the who
 </tr>
 </table>
 
-## <picture><img src = "https://github.com/abello-r/abello-r/blob/main/icons8-bl%C3%A4tter-100.png" width = 22px></picture> **Tech Stack & Achievements**
-
-<table>
-<tr>
-<td width="50%">
+## <picture><img src = "https://github.com/abello-r/abello-r/blob/main/icons8-bl%C3%A4tter-100.png" width = 22px></picture> **Achievements**
 
 <div align="center">
-<img src="https://github.com/abello-r/abello-r/blob/main/lego-stack.png?raw=true" alt="My core stack as LEGO bricks: Python, SQL, MongoDB, C, TypeScript, Docker and Ansible">
-<p>
-<br>
-</p>
-<p>The tools I keep coming back to. Could I show it with standard tech icons? Sure. But where's the fun in that when you have LEGO?
-</p>
-</div>
-                                                                                      
-</td>
-
-<td width="50%"><div align="center">
 
 **🥇 First Place - Cursor Build Night Málaga** • *Jul 2026*  
 
