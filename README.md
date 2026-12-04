@@ -15,21 +15,6 @@ Software developer with 6 years of professional experience. I care about the who
 <table>
 <tr>
 <td>
-<h3 align="center">The Front Desk</h3>
-<div align="center">
-<a href="https://the-frontdesk.netlify.app" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/the-front-desk.png?raw=true" alt="The Front Desk: a pixel-art office where you stamp each request with the right status code"></a>
-<p>
-<br>
-<a href="https://the-frontdesk.netlify.app" target="_blank">
-<img src="https://img.shields.io/badge/Play-63b8fe?style=for-the-badge&logo=netlify&logoColor=white">
-</a>
-</p>
-<p>A pixel-art game to learn how APIs and webhooks work by running the front desk of a company that still runs on paper: 15 days in English, Spanish and French, stamping each request with the right status code.</p>
-</div>
-</td>
-</tr>
-<tr>
-<td>
 <h3 align="center">The Kingdom of Records</h3>
 <div align="center">
 <a href="https://kingdom-of-records.netlify.app" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/kingdom-of-records.gif?raw=true"></a>
@@ -43,6 +28,22 @@ Software developer with 6 years of professional experience. I care about the who
 </a>
 </p>
 <p>A pixel-art game to learn SQL by solving a medieval mystery: 15 levels in English, Spanish and French, with real SQL running in the browser.</p>
+</div>
+</td>
+</tr>
+<tr>
+<td>
+<h3 align="center">The Front Desk</h3>
+<div align="center">
+<a href="https://the-frontdesk.netlify.app" target="_blank"><img src="https://github.com/abello-r/abello-r/blob/main/the-front-desk.png?raw=true" alt="The Front Desk: a pixel-art office where you stamp each request with the right status code"></a>
+<p>
+<br>
+<a href="https://the-frontdesk.netlify.app" target="_blank">
+<img src="https://img.shields.io/badge/Play-63b8fe?style=for-the-badge&logo=netlify&logoColor=white">
+</a>
+<img src="https://img.shields.io/badge/In_development-f0a020?style=for-the-badge" alt="In development">
+</p>
+<p>A pixel-art game to learn how APIs and webhooks work by running the front desk of a company that still runs on paper: 15 days in English, Spanish and French, stamping each request with the right status code.</p>
 </div>
 </td>
 </tr>
